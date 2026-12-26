@@ -1,3 +1,4 @@
+#veri seti kontrolu etiketsiz resim var mı diye kontrol edildi
 from pathlib import Path
 
 for ad in ["kaggle", "zenodo"]:
@@ -16,4 +17,3 @@ for ad in ["kaggle", "zenodo"]:
     print("  resim :", len(resimler))
     print("  etiket:", len(etiketler))
     print("  etiketsiz resim:", len(resimler - etiketler))
-    
