@@ -1,0 +1,15 @@
+# Sanal ortam: herkes kendisi kurar
+.venv/
+
+# Fotoğraflar: plaka kişisel veri olabilir (KVKK)
+data/
+outputs/
+
+# Modeller ve eğitim çıktıları: büyük dosyalar
+*.pt
+runs/
+
+# Python ve Mac'in otomatik dosyaları
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
